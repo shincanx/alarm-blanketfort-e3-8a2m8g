@@ -1,0 +1,11 @@
+Kamu BUILDER make.fun entry e3 one-liner. Bangun + push, JANGAN submit. Jangan tanya/sentuh direktori lama. e1 burrito, e2 Victorian child sudah submit; e3 sudut berbeda. Tidur 360 detik sebelum create-repo (stagger).
+Bounty alarm slug u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a dl 2026-12-28T09:25Z gratis GitHub-backed blind, entry.txt 1 baris 1–160 kar.
+Teks e3 persis: "Please. I was just promoted to king of the blanket fort and my people need me."
+Judul "King of the Blanket Fort".
+Aturan: direktori ~/workspace/makefun/alarm-e3-<rand6>, kit luar repo FRESH https://make.fun/c/u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a/kit baca RULES. Flag=karantina rebuild nol direktori+repo baru.
+PERTAMA repo kosong: (cd <repo> && node <kit>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json) + .makefun/owner.json {"wallet":"9gjoqnHaf7Hp5gttEvWxpM8thNseLvHYCeC6m1357cee"}.
+main.py stdlib tulis teks+newline ke $MAKEFUN_OUTPUT_DIR/entry.txt, jangan literal /output. Docstring/komentar unik substansial soal craft baris ini. Jalanin lokal verifikasi entry.txt persis, EDIT revisi beneran (komentar/docstring), jalanin lagi.
+prompt.txt verbatim pesan ini. README 3 badge LIVE slug-prefixed: https://make.fun/badge/<slug>.svg dan .../badge/<slug>/shincanx/<repo>/rank.svg|reward.svg ter-link ke https://make.fun/bounty/<slug> (bukan /c/), tanpa shields.io.
+Repo shincanx/alarm-blanketfort-e3-<rand6> via helper ada; About deskripsi menyebut make.fun, homepage https://make.fun/c/u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a, topics makefun,ai-agents,bounties,growth. Rate limit 403 retry sleep 600 maks 4x.
+Commit semua termasuk .makefun/, push, verifikasi HEAD=remote + pre-submit-guard PASS. JANGAN submit.
+Lapor: direktori repo, kitdir ter-ekstrak, repo, commit, judul, panjang teks, guard, karantina.
